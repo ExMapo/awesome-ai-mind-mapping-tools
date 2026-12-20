@@ -49,6 +49,7 @@ These tools support **AI-powered idea generation, summarization, or automation**
 - [NoteGPT](https://notegpt.io/) - AI summarization and mapping features
 - [Monica](https://monica.im/) - AI assistant with visual idea support
 - [Mermaid Chart](https://www.mermaidchart.com/) - AI diagram and structured visual generation
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
