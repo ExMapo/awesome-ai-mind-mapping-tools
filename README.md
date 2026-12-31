@@ -29,6 +29,7 @@ These tools support **AI-powered idea generation, summarization, or automation**
 - [XMind AI](https://xmind.ai) - AI-assisted idea generation and structured thinking
 - [GitMind](https://gitmind.com/) - Mind mapping and AI chatbot support
 - [Lucidchart](https://www.lucidchart.com/) - Diagramming and visual thinking with AI features
+- [StudyWithMind](https://studywithmind.com/ai-mind-map-generator) - Turns PDFs and lecture slides into interactive mind maps, flashcards, and quizzes
 - [Mapify](https://mapify.so/) - AI-powered mind map and summarization tool
 - [MyMap AI](https://www.mymap.ai/) - AI visual thinking and mapping tool
 - [Mindomo](https://www.mindomo.com/) - Mind mapping with AI-enhanced features
